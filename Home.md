@@ -1,6 +1,6 @@
 ## Getting started
 
-* Download FleetManager folder
+* [Download FleetManager](https://github.com/romdum/FleetManager/archive/master.zip) folder
 * Move the folder into wp-content/plugins
 * Activate the plugin in admin interface
 * (Optional) [Import Brand / Model](https://github.com/romdum/FleetManager/wiki/Import---Export)
