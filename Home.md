@@ -8,6 +8,6 @@
 
 ## Table of contents
 
-* [1. Settings configuration](https://github.com/romdum/FleetManager/wiki/Settings)
-* [2. Import / Export](https://github.com/romdum/FleetManager/wiki/Import---Export)
-* [3. Shortcodes](https://github.com/romdum/FleetManager/wiki/Shortcodes)
+1. [Settings configuration](https://github.com/romdum/FleetManager/wiki/Settings)
+2. [Import / Export](https://github.com/romdum/FleetManager/wiki/Import---Export)
+3. [Shortcodes](https://github.com/romdum/FleetManager/wiki/Shortcodes)
