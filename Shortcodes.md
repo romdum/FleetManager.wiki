@@ -1,8 +1,34 @@
+## FM_photo_url
 
-|Nom         |Description                               | Exemple                                       |
-|------------|------------------------------------------|-----------------------------------------------|
-|FM_photo_url|Return vehicle pic URL                    |[FM_photo_url photo_id='1' post_id='1']        |
-|FM_info     |Return a vehicle information              |[FM_info info_name='year' post_id='1']         |
+Return vehicle pic URL.
+
+__Parameters:__
+
+* `photo_id`: [Optional] the photo id you want (in the same order as in vehicle edit page, default 1).
+* `post_id`: [Optional] the post id on which you want the URL (default current post id).
+
+__Example:__
+
+```
+[FM_photo_url photo_id='1' post_id='1']
+[FM_photo_url]
+```
+
+## FM_info
+
+Return a vehicle information.
+
+__Parameters:__
+
+* `info_name`: info you want.
+* `post_id`: [Optional] the post id on which you want the info (default current post id).
+
+__Example:__
+
+```
+[FM_info info_name='year' post_id='1']
+[FM_info info_name='year']
+```
 
 __FM_info *info_name* parameters list__
 
