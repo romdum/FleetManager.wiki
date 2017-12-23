@@ -1,0 +1,10 @@
+## Variables prefix
+
+
+| Type   | Prefix | Example  | 
+|:------:|:------:|:--------:|
+| int    | i      | iPostId  |
+| double | d      | dPrice   |
+| string | s      | sName    |
+| array  | a      | aInfos   |
+| object | o      | oVehicle |
